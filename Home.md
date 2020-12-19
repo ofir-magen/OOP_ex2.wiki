@@ -1,8 +1,8 @@
 Welcome to the OOP_ex2 wiki!
 
 Authors:
-`__**Yuval Ben Yaakov**__`
-_**Ofir Magen**_
+**Yuval Ben Yaakov**,
+**Ofir Magen**
 
 In this Assignment we have built a "catch em' all" game  that the main purpose of this game is to catch the most pokemons while using the move() method as low as possible , we implement the game in package api and it contains important classes like game_service that implements the game itself and directed_weighted_graph to implement the graph the game lies on ,the UI of this game located in package gameClient and  a all built around the MyFrame (contains the game frame) and Arena (contains all the game UI).
 
