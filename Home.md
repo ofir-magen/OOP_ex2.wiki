@@ -1,7 +1,7 @@
 Welcome to the OOP_ex2 wiki!
 
 
-
+Stages and Scores (uploaded to the server with id: 315341552).
 ***
 Stage 0: {Score: 147 , moves: 292}  
 ***
@@ -45,8 +45,8 @@ Stage 19: {Score: 310 , moves: 583}
 ***
 Stage 20: {Score: 140 , moves: 291}  
 ***
-Stage 21: {Score: 140 , moves: 291}
+Stage 21: {Score: 129 , moves: 586}
 ***
-Stage 22: {Score: 140 , moves: 291}
+Stage 22: {Score: 196 , moves: 291}
 ***
-Stage 23: {Score: 140 , moves: 291}
+Stage 23: {Score: 587 , moves: 585}
